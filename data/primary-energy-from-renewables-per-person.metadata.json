@@ -1,0 +1,39 @@
+{
+  "chart": {
+    "title": "Primary energy from renewables per person",
+    "subtitle": "Measured in kilowatt-hours of total energy supply per person.",
+    "note": "Renewables include hydropower, solar, wind, geothermal, bioenergy, and waste, but not traditional biomass.",
+    "citation": "Energy Institute – Statistical Review of World Energy (2026); Smil (2017); Population based on various sources (2024)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/energy-mix?v=1&csvType=full&useColumnShortNames=false&metric=per_capita&source=renewables",
+    "selection": [
+      "United States",
+      "United Kingdom",
+      "China",
+      "World",
+      "India",
+      "Brazil",
+      "South Africa"
+    ]
+  },
+  "columns": {
+    "Renewables per capita": {
+      "titleShort": "Renewables per capita",
+      "titleLong": "Renewables per capita",
+      "descriptionShort": "Measured in kilowatt-hours of total energy supply per person.",
+      "descriptionProcessing": "- For the World, data before 1965 (going back to 1800) comes from Vaclav Smil's historical estimates (2017).\n- We calculate per capita figures by dividing by population, using our [long-term population estimates](https://ourworldindata.org/population-sources). Population estimates from 2024 onwards are projections released by the UN.",
+      "shortUnit": "kWh",
+      "unit": "kilowatt-hours per person",
+      "timespan": "1800-2025",
+      "type": "Numeric",
+      "owidVariableId": 1295448,
+      "shortName": "renewables_per_capita_kwh",
+      "lastUpdated": "2026-06-30",
+      "nextUpdate": "2027-06-30",
+      "citationShort": "Energy Institute – Statistical Review of World Energy (2026); Smil (2017); Population based on various sources (2024) – with major processing by Our World in Data",
+      "citationLong": "Energy Institute – Statistical Review of World Energy (2026); Smil (2017); Population based on various sources (2024) – with major processing by Our World in Data. “Renewables per capita” [dataset]. Energy Institute, “Statistical Review of World Energy”; Smil, “Energy Transitions: Global and National Perspectives”; Various sources, “Population” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1295448.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-12-08",
+  "activeFilters": {}
+}
